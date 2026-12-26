@@ -30,11 +30,12 @@
     "eslint": "^9.34.0",
     "mocha": "^11.7.1",
     "mocha-helpers": "^11.0.1",
-    "standard-node-template": "8.0.0"
+    "standard-node-template": "8.1.0"
   },
   "peerDependencies": {
     "eslint": ">=9"
   },
+  "type": "module",
   "engines": {
     "node": ">=22.11"
   }
